@@ -1,0 +1,133 @@
+{
+  "pin": {
+    "sha256": "1ca37bfb6926180ad41ed36744fdde49ff50f3332dfcfca2d275a7637c4de787",
+    "stateRoot": "sha256-cb7c9938af1c5ea5081648ac6682b07e2bf093be3653232e4f9584a22ccbb2a8"
+  },
+  "counts": {
+    "cases": 84,
+    "ask": 12,
+    "agree": 72
+  },
+  "witness": {
+    "hours": 4,
+    "crew": 2,
+    "kit": true,
+    "status": "ASK",
+    "options": [
+      {
+        "source": "counter",
+        "unitFils": 4500,
+        "visitFils": 36000
+      },
+      {
+        "source": "calendar",
+        "unitFils": 3900,
+        "visitFils": 31200
+      }
+    ],
+    "en": "At exactly four hours, does the regular rate or the discounted rate apply?",
+    "ar": "عند حجز أربع ساعات بالضبط، هل يُطبّق السعر العادي أم المخفض؟"
+  },
+  "report": [
+    {
+      "query": "\"exceeds four hours\"",
+      "bundle": "counter-en.receipt.json",
+      "source": "counter",
+      "verified": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_e75d8b5b79fa4db789eb0fc3",
+        "byteSha256": "1ca37bfb6926180ad41ed36744fdde49ff50f3332dfcfca2d275a7637c4de787",
+        "stateRoot": "sha256-cb7c9938af1c5ea5081648ac6682b07e2bf093be3653232e4f9584a22ccbb2a8",
+        "principal": "box:reader",
+        "redactedCaller": false,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "citation": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-e39b0df2c89f31bb2f585310e8b47bc64f852653e23b9a043b903ffbf49f24aa",
+        "pack": {
+          "byteSha256": "1ca37bfb6926180ad41ed36744fdde49ff50f3332dfcfca2d275a7637c4de787",
+          "stateRoot": "sha256-cb7c9938af1c5ea5081648ac6682b07e2bf093be3653232e4f9584a22ccbb2a8"
+        }
+      }
+    },
+    {
+      "query": "تتجاوز",
+      "bundle": "counter-ar.receipt.json",
+      "source": "counter",
+      "verified": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_15f4fcedda9a476eb70ca17e",
+        "byteSha256": "1ca37bfb6926180ad41ed36744fdde49ff50f3332dfcfca2d275a7637c4de787",
+        "stateRoot": "sha256-cb7c9938af1c5ea5081648ac6682b07e2bf093be3653232e4f9584a22ccbb2a8",
+        "principal": "box:reader",
+        "redactedCaller": false,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "citation": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-b8f0d1e2ddad3e058e62ec1e7cd2859999774167eb8e05fbf6f10e3d2fd14a2c",
+        "pack": {
+          "byteSha256": "1ca37bfb6926180ad41ed36744fdde49ff50f3332dfcfca2d275a7637c4de787",
+          "stateRoot": "sha256-cb7c9938af1c5ea5081648ac6682b07e2bf093be3653232e4f9584a22ccbb2a8"
+        }
+      }
+    },
+    {
+      "query": "\"including exactly four\"",
+      "bundle": "calendar-en.receipt.json",
+      "source": "calendar",
+      "verified": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_bf50553058fc49758be349e9",
+        "byteSha256": "1ca37bfb6926180ad41ed36744fdde49ff50f3332dfcfca2d275a7637c4de787",
+        "stateRoot": "sha256-cb7c9938af1c5ea5081648ac6682b07e2bf093be3653232e4f9584a22ccbb2a8",
+        "principal": "box:reader",
+        "redactedCaller": false,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "citation": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-3089a59571e8c7dc132b0c3abdb5a2cfecb0fc2937ca6921ab168279c095869b",
+        "pack": {
+          "byteSha256": "1ca37bfb6926180ad41ed36744fdde49ff50f3332dfcfca2d275a7637c4de787",
+          "stateRoot": "sha256-cb7c9938af1c5ea5081648ac6682b07e2bf093be3653232e4f9584a22ccbb2a8"
+        }
+      }
+    },
+    {
+      "query": "ابتداء",
+      "bundle": "calendar-ar.receipt.json",
+      "source": "calendar",
+      "verified": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_94833302892c456fbaae1e23",
+        "byteSha256": "1ca37bfb6926180ad41ed36744fdde49ff50f3332dfcfca2d275a7637c4de787",
+        "stateRoot": "sha256-cb7c9938af1c5ea5081648ac6682b07e2bf093be3653232e4f9584a22ccbb2a8",
+        "principal": "box:reader",
+        "redactedCaller": false,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "citation": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-01e763ae1c73ca6e5b143f93ecc14887605ed71c454f7ba7b17c12967cd5e0bd",
+        "pack": {
+          "byteSha256": "1ca37bfb6926180ad41ed36744fdde49ff50f3332dfcfca2d275a7637c4de787",
+          "stateRoot": "sha256-cb7c9938af1c5ea5081648ac6682b07e2bf093be3653232e4f9584a22ccbb2a8"
+        }
+      }
+    }
+  ]
+}

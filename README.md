@@ -1,5 +1,7 @@
 # The Fourth Hour
 
+[**Try the interactive demo**](https://javadmhd1986-lgtm.github.io/knolo-fourth-hour/demo.html) · [Run the benchmark](BENCHMARK.md) · [Check Windows and Ubuntu results](https://github.com/javadmhd1986-lgtm/knolo-fourth-hour/actions/workflows/verify.yml)
+
 **Two valid receipts. One AED 48 disagreement.** A technician's counter leaflet discounts visits **over four hours**. The booking calendar discounts visits **from four hours**. Both are equally authoritative. Can your agent ask the right question without delaying every other booking?
 
 This English and Arabic [Knolo V5 pack](snapshot/skills.v5) gives you 84 bookings, four replayable receipts and a local grader. All prices and records are fictional. A receipt checks what a query returned and the authorization decision. It cannot tell you which discount policy to use.
